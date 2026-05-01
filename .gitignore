@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build/package outputs
+build/
+dist/
+*.egg-info/
+
+# Local environment files
+.env
+.env.*
+
+# Large generated assets
+artifacts/
+external/
+outputs/
+
+# Experiment logs: keep curated logs/results only
+logs/*
+!logs/trials.csv
+!logs/trials.jsonl
+results/*
+!results/summary.csv
+!results/report_ready_summary.csv
+!results/best_nfe20_config.json
+!results/best_nfe20_sampler.json
+!results/best_nfe50_config.json
+!results/best_nfe50_sampler.json
+
+# Temporary local files
+*.bak
+*.bak_*
+*.tmp
+*.log
+run_search_fix_*.log
+
+# Editor/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+# Budget config for NFE <= 20
+
+budget:
+  name: nfe20
+  max_nfe: 20
+
+baseline:
+  solver: euler
+  discretization: edm
+  stochastic: false
+  schedule: linear
+  scaling: none

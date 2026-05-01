@@ -1,0 +1,9 @@
+{
+  "solver": "heun",
+  "num_steps": 24,
+  "discretization": "edm",
+  "schedule": "linear",
+  "scaling": "none",
+  "stochastic": true,
+  "noise_scale": 0.1
+}

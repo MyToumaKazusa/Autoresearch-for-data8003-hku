@@ -1,0 +1,29 @@
+# Global experiment configuration
+
+project:
+  name: data8003_autoresearch_sampling
+
+paths:
+  edm_repo: external/edm
+  checkpoint: artifacts/checkpoints/baseline-cifar10-32x32-uncond-vp.pkl
+  output_root: outputs
+
+runtime:
+  device: cuda
+  base_seed: 20260420
+  num_seeds: 10
+
+sampling:
+  num_images: 5000
+  batch_size: 100
+
+evaluation:
+  fid_ref_stats: artifacts/stats/cifar10_ref_stats.npz
+  # auto tries GPU first and falls back to CPU if metric evaluation fails.
+  eval_device: auto
+
+search:
+  max_trials: 20
+  keep_top_k: 5
+  quick_num_images: 1200
+  warmup_strategy: random

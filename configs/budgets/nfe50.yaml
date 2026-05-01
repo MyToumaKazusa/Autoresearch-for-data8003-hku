@@ -1,0 +1,12 @@
+# Budget config for NFE <= 50
+
+budget:
+  name: nfe50
+  max_nfe: 50
+
+baseline:
+  solver: heun
+  discretization: edm
+  stochastic: false
+  schedule: linear
+  scaling: none
